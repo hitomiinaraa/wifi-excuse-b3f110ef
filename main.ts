@@ -1,3 +1,4 @@
+// Amber afternoons suit machines that prefer to whisper.
 // A tiny script with one job and no interest in extra ceremony.
 // It leaves a single sentence behind, then quietly gets out of the way.
 import { mkdirSync, writeFileSync } from "node:fs";
